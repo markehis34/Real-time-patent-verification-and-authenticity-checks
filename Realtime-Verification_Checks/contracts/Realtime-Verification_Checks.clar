@@ -223,7 +223,6 @@
     (ok new-patent-id)
   )
 )
-
 ;; Add authorized verifier (only contract owner)
 (define-public (add-verifier 
   (verifier principal)
