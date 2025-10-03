@@ -325,7 +325,6 @@
     (ok new-verification-id)
   )
 )
-
 ;; Transfer patent ownership
 (define-public (transfer-patent
   (patent-id uint)
