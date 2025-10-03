@@ -164,7 +164,6 @@
 )
 
 ;; Public functions
-
 ;; Register a new patent
 (define-public (register-patent 
   (patent-number (string-ascii 50))
