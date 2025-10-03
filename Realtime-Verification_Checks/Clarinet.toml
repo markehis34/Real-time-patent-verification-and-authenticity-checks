@@ -1,0 +1,19 @@
+[project]
+name = 'Realtime-Verification_Checks'
+description = ''
+authors = []
+telemetry = true
+cache_dir = '.\.cache'
+requirements = []
+[contracts.Realtime-Verification_Checks]
+path = 'contracts/Realtime-Verification_Checks.clar'
+clarity_version = 3
+epoch = 3.1
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
