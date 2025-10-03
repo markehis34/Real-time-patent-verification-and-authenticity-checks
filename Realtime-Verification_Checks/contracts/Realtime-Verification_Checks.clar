@@ -265,7 +265,6 @@
     (ok true)
   )
 )
-
 ;; Perform patent verification
 (define-public (verify-patent
   (patent-id uint)
