@@ -64,7 +64,6 @@
     authenticity-score: uint
   }
 )
-
 ;; Patent Verification History (linking verifications to patents)
 (define-map patent-verifications
   { patent-id: uint, verification-index: uint }
