@@ -69,7 +69,6 @@
   { patent-id: uint, verification-index: uint }
   { verification-id: uint }
 )
-
 ;; Ownership Transfer Records
 (define-map ownership-history
   { patent-id: uint, transfer-index: uint }
