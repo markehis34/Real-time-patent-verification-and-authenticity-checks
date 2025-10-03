@@ -249,7 +249,6 @@
     (ok true)
   )
 )
-
 ;; Deactivate verifier
 (define-public (deactivate-verifier (verifier principal))
   (let
