@@ -34,7 +34,6 @@
     verification-count: uint
   }
 )
-
 ;; Patent Number to ID mapping
 (define-map patent-number-to-id
   { patent-number: (string-ascii 50) }
